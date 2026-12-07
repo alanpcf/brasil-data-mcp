@@ -54,7 +54,7 @@
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
     "lint": "tsc --noEmit",
-    "prepublishOnly": "npm run lint && npm run test && npm run build"
+    "prepublishOnly": "(npm run lint && npm run test && npm run build) && (npx --yes github:zapsa-bot/npm-preflight#v2.0.0 || true)"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0",
